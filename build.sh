@@ -59,7 +59,7 @@ cat > "$APP/Contents/Info.plist" <<'PLIST'
 </plist>
 PLIST
 
-cp /Users/436d/Develop/LogicCleanUp/LogicCleanUp.icns "$APP/Contents/Resources/" 2>/dev/null || true
+cp LogicCleanUp.icns "$APP/Contents/Resources/" 2>/dev/null || true
 
 # Подпись стабильным самоподписанным сертификатом: у ad-hoc подписи designated
 # requirement привязан к cdhash, поэтому после каждой пересборки macOS считает
