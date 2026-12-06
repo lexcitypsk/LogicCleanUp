@@ -23,9 +23,9 @@ Logic Pro умеет удалять неиспользуемые файлы из
 - **Отчёт** — итоги в Markdown и CSV (`~/Documents/LogicCleanUp`).
 - **Статистика и журнал** — сколько освобождено, сколько файлов удалено, ошибки.
 
-## 📥 Скачать
+## Скачать / Download
 
-- **LogicCleanUp.app** — готовая сборка для macOS (требуется macOS 13 или новее и установленный Logic Pro).
+* **macOS:** [`LogicCleanUp-1.0.0.zip`](https://github.com/lexcitypsk/LogicCleanUp/releases/download/v1.0.0/LogicCleanUp-1.0.0.zip) — Logic CleanUp (`.app`) для macOS (требуется macOS 13 или новее и установленный Logic Pro).
 
 ## 🛠 Как запустить
 
