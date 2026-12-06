@@ -1,5 +1,7 @@
 # Logic CleanUp
 
+[![Download](https://img.shields.io/badge/Download-LogicCleanUp-1.0-2.0A745D?style=flat-square)](https://github.com/lexcitypsk/LogicCleanUp/releases/latest)
+
 **Logic CleanUp** — автоматическая macOS-утилита для Logic Pro. Она берёт на себя рутинную работу по очистке проектов: открывает `.logicx`-проекты, запускает встроенный в Logic Pro инструмент очистки (`File → Project Management → Clean Up…`) и подтверждает удаление.
 
 Logic Pro умеет удалять неиспользуемые файлы из проекта. Но делать это вручную для каждого проекта — мучение. Logic CleanUp автоматизирует этот цикл и позволяет очистить проекты за один запуск.
